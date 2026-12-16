@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*_озвучка.mp4
+*_dub.mp4
+pig.png

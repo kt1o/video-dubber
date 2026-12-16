@@ -1,0 +1,6 @@
+python-dotenv
+requests
+numpy
+Pillow
+faster-whisper
+imageio-ffmpeg
